@@ -13,7 +13,7 @@
 | 名前 | 必須 | 内容 |
 |---|---|---|
 | GITHUB_TOKEN | ○ | 下記の最小権限トークン |
-| GITHUB_ORG | ○ | TECHIS-team-rising |
+| GITHUB_ORG | ○ | 任意のgithub組織 |
 | FORM_PASSCODE | ○ | 12文字以上のランダムな合言葉（短いと動作しません） |
 | ALLOWED_EMAIL_DOMAINS | 任意 | メール招待を許可するドメイン（例: `example.com,example.org`）。ユーザー名での招待には適用されません |
 | MAX_INVITES_PER_HOUR | 任意 | 1時間あたりの招待上限（既定 10、インスタンス単位） |
